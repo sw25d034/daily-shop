@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="mn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DailyShop – Сагс</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <style>
+      .cart-img {
+        width: 80px;
+        height: 80px;
+        object-fit: cover;
+        border-radius: 6px;
+      }
+      .quantity-input {
+        width: 70px;
+      }
+      .cart-item {
+        transition: all 0.2s;
+      }
+      .cart-item:hover {
+        background-color: #f8f9fa;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top"
+    >
+      <div class="container">
+        <a class="navbar-brand" href="index.html"
+          ><i class="bi bi-cart4 me-2"></i
+          ><span class="text-primary">Daily</span>Shop</a
+        >
+        <a href="products.html" class="btn btn-outline-primary ms-auto"
+          >Үргэлжлүүлэх</a
+        >
+      </div>
+    </nav>
+
+    <!-- CART -->
+    <section class="py-5">
+      <div class="container">
+        <h2 class="mb-4">Таны сагс</h2>
+        <div class="row">
+          <!-- ITEMS -->
+          <div class="col-md-8" id="cart-items">
+            <!-- Sample item -->
+            <div
+              class="card mb-3 cart-item d-flex flex-row align-items-center p-2"
+            >
+              <img
+                src="assets/images/product1.jpg"
+                class="cart-img me-3"
+                alt="Алим 1кг"
+              />
+              <div class="flex-grow-1">
+                <h6 class="mb-1">Алим 1кг</h6>
+                <small class="text-muted price" data-price="3500">3,500₮</small>
+              </div>
+              <input
+                type="number"
+                class="form-control quantity-input me-3"
+                value="1"
+                min="1"
+              />
+              <strong class="me-3 subtotal">3,500₮</strong>
+              <button class="btn btn-sm btn-outline-danger remove-item">
+                <i class="bi bi-trash"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- SUMMARY -->
+          <div class="col-md-4">
+            <div class="card">
+              <div class="card-body">
+                <h5>Нийт дүн</h5>
+                <hr />
+                <div class="d-flex justify-content-between">
+                  <span>Дүн</span><span id="subtotal">3,500₮</span>
+                </div>
+                <div class="d-flex justify-content-between">
+                  <span>Хүргэлт</span><span id="delivery">0₮</span>
+                </div>
+                <hr />
+                <div class="d-flex justify-content-between fw-bold">
+                  <span>Нийт</span><span id="grandtotal">3,500₮</span>
+                </div>
+                <a href="checkout.html" class="btn btn-primary w-100 mt-3"
+                  >Захиалах</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white py-4">
+      <div class="container text-center">
+        <p class="mb-1">© 2024 DailyShop</p>
+        <small>Өдөр тутмын хэрэгцээ таны гарт</small>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      const cartItems = document.getElementById("cart-items");
+      const subtotalEl = document.getElementById("subtotal");
+      const grandtotalEl = document.getElementById("grandtotal");
+
+      function updateTotals() {
+        let subtotal = 0;
+        cartItems.querySelectorAll(".cart-item").forEach((item) => {
+          const price = parseInt(item.querySelector(".price").dataset.price);
+          const qty = parseInt(item.querySelector(".quantity-input").value);
+          const total = price * qty;
+          item.querySelector(".subtotal").textContent =
+            total.toLocaleString() + "₮";
+          subtotal += total;
+        });
+        subtotalEl.textContent = subtotal.toLocaleString() + "₮";
+        grandtotalEl.textContent = subtotal.toLocaleString() + "₮";
+      }
+
+      cartItems.addEventListener("input", (e) => {
+        if (e.target.classList.contains("quantity-input")) updateTotals();
+      });
+
+      cartItems.addEventListener("click", (e) => {
+        if (e.target.closest(".remove-item")) {
+          e.target.closest(".cart-item").remove();
+          updateTotals();
+        }
+      });
+
+      updateTotals();
+    </script>
+  </body>
+</html>

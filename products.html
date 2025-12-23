@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="mn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DailyShop – Бараанууд</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      .card img {
+        height: 200px;
+        object-fit: cover;
+      }
+      .filter-section h5 {
+        font-weight: 600;
+      }
+      .btn-cart {
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top"
+    >
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <i class="bi bi-cart4 me-2"></i
+          ><span class="text-primary">Daily</span>Shop
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Нүүр</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="products.html">Бараанууд</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="categories.html">Ангилал</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">Бидний тухай</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Холбогдох</a>
+            </li>
+          </ul>
+          <a href="cart.html" class="btn btn-primary position-relative">
+            <i class="bi bi-cart"></i>
+            <span
+              class="badge bg-danger position-absolute top-0 start-100 translate-middle"
+              id="cart-count"
+              >0</span
+            >
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <section class="py-4 bg-light">
+      <div class="container">
+        <h2 class="mb-0">Бараанууд</h2>
+      </div>
+    </section>
+
+    <!-- FILTER + PRODUCTS -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row">
+          <!-- FILTER -->
+          <div class="col-md-3 mb-4 filter-section">
+            <h5>Шүүлтүүр</h5>
+            <hr />
+            <label class="form-label">Ангилал</label>
+            <select class="form-select mb-3">
+              <option>Бүгд</option>
+              <option>Хүнс</option>
+              <option>Гэр ахуйн бараа</option>
+              <option>Цахим бараа</option>
+              <option>Гоо сайхан</option>
+            </select>
+
+            <label class="form-label">Эрэмбэлэх</label>
+            <select class="form-select mb-3">
+              <option>Шинэ</option>
+              <option>Үнэ өсөх</option>
+              <option>Үнэ буурах</option>
+            </select>
+          </div>
+
+          <!-- PRODUCTS -->
+          <div class="col-md-9">
+            <div class="row g-4">
+              <!-- Product Item 1 -->
+              <div class="col-md-4">
+                <div class="card h-100">
+                  <img
+                    src="https://hips.hearstapps.com/hmg-prod/images/apples-at-farmers-market-royalty-free-image-1627321463.jpg?crop=1.00xw:0.631xh;0.00160xw,0.206xh&resize=1400:*"
+                    class="card-img-top"
+                    alt="Алим"
+                  />
+                  <div class="card-body d-flex flex-column">
+                    <h6 class="card-title">Алим 1кг</h6>
+                    <p class="fw-bold text-primary">3,500₮</p>
+                    <div class="mt-auto d-flex gap-2">
+                      <a
+                        href="product-detail.html"
+                        class="btn btn-outline-primary btn-sm btn-cart"
+                        >Дэлгэрэнгүй</a
+                      >
+                      <button
+                        class="btn btn-primary btn-sm btn-cart add-to-cart"
+                      >
+                        <i class="bi bi-cart-plus"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Product Item 2 -->
+              <div class="col-md-4">
+                <div class="card h-100">
+                  <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR71vh1xfsUHS25azvSX75gfJaJqC0DJTMb4A&s"
+                    class="card-img-top"
+                    alt="Саван"
+                  />
+                  <div class="card-body d-flex flex-column">
+                    <h6 class="card-title">Саван</h6>
+                    <p class="fw-bold text-primary">2,000₮</p>
+                    <div class="mt-auto d-flex gap-2">
+                      <a
+                        href="product-detail.html"
+                        class="btn btn-outline-primary btn-sm btn-cart"
+                        >Дэлгэрэнгүй</a
+                      >
+                      <button
+                        class="btn btn-primary btn-sm btn-cart add-to-cart"
+                      >
+                        <i class="bi bi-cart-plus"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Product Item 3 -->
+              <div class="col-md-4">
+                <div class="card h-100">
+                  <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWZZanfFsujEJY1884ecG7WAG3x9boNJNFZg&s"
+                    class="card-img-top"
+                    alt="Сүү"
+                  />
+                  <div class="card-body d-flex flex-column">
+                    <h6 class="card-title">Сүү 1л</h6>
+                    <p class="fw-bold text-primary">2,200₮</p>
+                    <div class="mt-auto d-flex gap-2">
+                      <a
+                        href="product-detail.html"
+                        class="btn btn-outline-primary btn-sm btn-cart"
+                        >Дэлгэрэнгүй</a
+                      >
+                      <button
+                        class="btn btn-primary btn-sm btn-cart add-to-cart"
+                      >
+                        <i class="bi bi-cart-plus"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Product Item 4 -->
+              <div class="col-md-4">
+                <div class="card h-100">
+                  <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPN-iIzmuvXpkDosxZOdnhnX2NLJTOoCQuZw&s"
+                    class="card-img-top"
+                    alt="Бяслаг"
+                  />
+                  <div class="card-body d-flex flex-column">
+                    <h6 class="card-title">Бяслаг 200г</h6>
+                    <p class="fw-bold text-primary">1,500₮</p>
+                    <div class="mt-auto d-flex gap-2">
+                      <a
+                        href="product-detail.html"
+                        class="btn btn-outline-primary btn-sm btn-cart"
+                        >Дэлгэрэнгүй</a
+                      >
+                      <button
+                        class="btn btn-primary btn-sm btn-cart add-to-cart"
+                      >
+                        <i class="bi bi-cart-plus"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Product Item 5 -->
+              <div class="col-md-4">
+                <div class="card h-100">
+                  <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1A_DYN3vKRziaWHBRhIQ_TOJKaDpETAC7qw&s"
+                    class="card-img-top"
+                    alt="Бууцай"
+                  />
+                  <div class="card-body d-flex flex-column">
+                    <h6 class="card-title">Бууцай 500г</h6>
+                    <p class="fw-bold text-primary">1,800₮</p>
+                    <div class="mt-auto d-flex gap-2">
+                      <a
+                        href="product-detail.html"
+                        class="btn btn-outline-primary btn-sm btn-cart"
+                        >Дэлгэрэнгүй</a
+                      >
+                      <button
+                        class="btn btn-primary btn-sm btn-cart add-to-cart"
+                      >
+                        <i class="bi bi-cart-plus"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- row -->
+          </div>
+          <!-- col-md-9 -->
+        </div>
+        <!-- row -->
+      </div>
+      <!-- container -->
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white py-4">
+      <div class="container text-center">
+        <p class="mb-1">© 2024 DailyShop</p>
+        <small>Өдөр тутмын хэрэгцээ таны гарт</small>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Cart Counter Script -->
+    <script>
+      let cartCount = 0;
+      const cartBadge = document.getElementById("cart-count");
+      document.querySelectorAll(".add-to-cart").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          cartCount++;
+          cartBadge.textContent = cartCount;
+        });
+      });
+    </script>
+  </body>
+</html>

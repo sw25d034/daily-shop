@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="mn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DailyShop – Нүүр</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <style>
+      /* Hero Banner */
+      .hero-banner {
+        background: url("assets/images/hero.jpg") center/cover no-repeat;
+        position: relative;
+        min-height: 60vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+      }
+      .hero-banner::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.3);
+      }
+      .hero-banner .container {
+        position: relative;
+        z-index: 1;
+      }
+      .card img {
+        object-fit: cover;
+        height: 200px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top"
+    >
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <i class="bi bi-cart4 me-2"></i
+          ><span class="text-primary">Daily</span>Shop
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Нүүр</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="products.html">Бараанууд</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="categories.html">Ангилал</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">Бидний тухай</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Холбогдох</a>
+            </li>
+          </ul>
+          <div class="d-flex">
+            <a href="login.html" class="btn btn-outline-primary me-2"
+              >Нэвтрэх</a
+            >
+            <a href="cart.html" class="btn btn-primary position-relative">
+              <i class="bi bi-cart"></i>
+              <span
+                class="badge bg-danger position-absolute top-0 start-100 translate-middle"
+                id="cart-count"
+                >0</span
+              >
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero-banner text-white text-center">
+      <div class="container py-5">
+        <h1 class="display-4 fw-bold">Өдөр тутмын хэрэгцээгээ нэг дороос</h1>
+        <p class="lead mt-3">
+          Хямд үнэ • Хурдан хүргэлт • Найдвартай үйлчилгээ
+        </p>
+        <a href="products.html" class="btn btn-light btn-lg mt-4">
+          <i class="bi bi-cart-plus me-2"></i>Одоо худалдаж эхлэх
+        </a>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="py-5 bg-light">
+      <div class="container">
+        <div class="row text-center g-4">
+          <div class="col-md-3">
+            <i class="bi bi-truck display-5 text-primary"></i>
+            <h5 class="mt-3">Үнэгүй хүргэлт</h5>
+            <p class="text-muted">100,000₮-с дээш</p>
+          </div>
+          <div class="col-md-3">
+            <i class="bi bi-arrow-clockwise display-5 text-primary"></i>
+            <h5 class="mt-3">30 хоног буцаах</h5>
+            <p class="text-muted">Эрсдэлгүй худалдан авалт</p>
+          </div>
+          <div class="col-md-3">
+            <i class="bi bi-shield-check display-5 text-primary"></i>
+            <h5 class="mt-3">Аюулгүй төлбөр</h5>
+            <p class="text-muted">Найдвартай систем</p>
+          </div>
+          <div class="col-md-3">
+            <i class="bi bi-headset display-5 text-primary"></i>
+            <h5 class="mt-3">24/7 Дэмжлэг</h5>
+            <p class="text-muted">Бид үргэлж бэлэн</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="py-5">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <h2>Онцлох бараанууд</h2>
+          <a href="products.html" class="btn btn-outline-primary"
+            >Бүгдийг үзэх</a
+          >
+        </div>
+        <div class="row g-4">
+          <!-- Product Item -->
+          <div class="col-md-3">
+            <div class="card h-100">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvWtkF7oodxsawm7pwlFd_wS1uBrJaesZAxA&s"
+                class="card-img-top"
+                alt="product1"
+              />
+              <div class="card-body">
+                <h6 class="card-title">Алим 1кг</h6>
+                <p class="text-primary fw-bold">3,500₮</p>
+                <a
+                  href="product-detail.html"
+                  class="btn btn-sm btn-primary w-100"
+                  >Дэлгэрэнгүй</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="card h-100">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2MAMvbMZaXscA-9VB9NJFiQsB01IwBSy_mg&s"
+                class="card-img-top"
+                alt="product2"
+              />
+              <div class="card-body">
+                <h6 class="card-title">Бууцай 500г</h6>
+                <p class="text-primary fw-bold">1,800₮</p>
+                <a
+                  href="product-detail.html"
+                  class="btn btn-sm btn-primary w-100"
+                  >Дэлгэрэнгүй</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="card h-100">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP2NuF3GLvRC8ZtXFXlCA7junSf4OMRfSybw&s"
+                class="card-img-top"
+                alt="product3"
+              />
+              <div class="card-body">
+                <h6 class="card-title">Сүү 1л</h6>
+                <p class="text-primary fw-bold">2,200₮</p>
+                <a
+                  href="product-detail.html"
+                  class="btn btn-sm btn-primary w-100"
+                  >Дэлгэрэнгүй</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="card h-100">
+              <img
+                src="https://youngsbazar.com/wp-content/uploads/2024/03/Cheddar-Cheese-Slice-jpg.webp"
+                class="card-img-top"
+                alt="product4"
+              />
+              <div class="card-body">
+                <h6 class="card-title">Бяслаг 200г</h6>
+                <p class="text-primary fw-bold">1,500₮</p>
+                <a
+                  href="product-detail.html"
+                  class="btn btn-sm btn-primary w-100"
+                  >Дэлгэрэнгүй</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white py-4">
+      <div class="container text-center">
+        <p class="mb-1">© 2024 DailyShop</p>
+        <small>Өдөр тутмын хэрэгцээ таны гарт</small>
+        <div class="mt-3">
+          <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-white me-3"
+            ><i class="bi bi-instagram"></i
+          ></a>
+          <a href="#" class="text-white"><i class="bi bi-twitter"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Dynamic Cart Counter -->
+    <script>
+      let cartCount = 0;
+      const cartBadge = document.getElementById("cart-count");
+      // Example: increase cart count on button click (demo)
+      document.querySelectorAll(".btn-primary").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          cartCount++;
+          cartBadge.textContent = cartCount;
+        });
+      });
+    </script>
+  </body>
+</html>
